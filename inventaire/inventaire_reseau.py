@@ -1,0 +1,1 @@
+print("inventaire_reseau")
